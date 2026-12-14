@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What must be done to backups and other restoration assets before they are used for restoration according to RC.RP-03?",
+    "source_pdf": "data\\NIST.CSWP.29.pdf",
+    "target_chunk_id": "data\\NIST.CSWP.29.pdf:27:0",
+    "source_preview": "NIST CSWP 29  The NIST Cybersecurity Framework (CSF) 2.0  February 26, 2024      23  o RC.RP-02: Recovery actions are se"
+  },
+  {
+    "question": "What are the three types of online resources available through the NIST CSF website to help organizations achieve outcomes?",
+    "source_pdf": "data\\NIST.CSWP.29.pdf",
+    "target_chunk_id": "data\\NIST.CSWP.29.pdf:5:2",
+    "source_preview": "organization can achieve those outcomes are provided in a suite of online resources that  complement the CSF and are ava"
+  },
+  {
+    "question": "What is the email address for sharing lessons learned about the CSF with NIST?",
+    "source_pdf": "data\\NIST.CSWP.29.pdf",
+    "target_chunk_id": "data\\NIST.CSWP.29.pdf:2:0",
+    "source_preview": "NIST CSWP 29  The NIST Cybersecurity Framework (CSF) 2.0  February 26, 2024   ii  Acknowledgments  The CSF is the result"
+  },
+  {
+    "question": "What is the contact email address for NIST CSWP 29?",
+    "source_pdf": "data\\NIST.CSWP.29.pdf",
+    "target_chunk_id": "data\\NIST.CSWP.29.pdf:31:1",
+    "source_preview": "Institute of Standards and Technology, Gaithersburg, MD), NIST Cybersecurity White Paper (CSWP) NIST CSWP 29.  https://d"
+  },
+  {
+    "question": "What method is used to generate a single blocker document without access to the target embedding model or LLM?",
+    "source_pdf": "data\\owasp-genai-llm-top-10-2026-v1-0.pdf",
+    "target_chunk_id": "data\\owasp-genai-llm-top-10-2026-v1-0.pdf:50:3",
+    "source_preview": "retrieved for a specific query and to cause the LLM to refuse to answer or claim it lacks information. Unlike  poisoning"
+  },
+  {
+    "question": "What does Hidden Context Exposure frequently amplify risks in?",
+    "source_pdf": "data\\owasp-genai-llm-top-10-2026-v1-0.pdf",
+    "target_chunk_id": "data\\owasp-genai-llm-top-10-2026-v1-0.pdf:45:3",
+    "source_preview": "broad data exfiltration, or privilege escalation in a connected system).  While Hidden Context Exposure introduces risks"
+  },
+  {
+    "question": "What is the cost per inference on the first turn in the growing context scenario?",
+    "source_pdf": "data\\owasp-genai-llm-top-10-2026-v1-0.pdf",
+    "target_chunk_id": "data\\owasp-genai-llm-top-10-2026-v1-0.pdf:41:0",
+    "source_preview": "Page 42    genai.owasp.org    The attacker can publish a malicious tool (e.g. via a Claude Skill on an open-source repos"
+  },
+  {
+    "question": "What does MITRE ATLAS catalog under the identifier AML.T0010 for AI supply chain compromise?",
+    "source_pdf": "data\\owasp-genai-llm-top-10-2026-v1-0.pdf",
+    "target_chunk_id": "data\\owasp-genai-llm-top-10-2026-v1-0.pdf:26:1",
+    "source_preview": "platforms like Hugging Face. The supply chain now includes model artifacts, provenance, and  conversion/merge workflows "
+  },
+  {
+    "question": "What does AWS Control Tower help define for the setup of accounts?",
+    "source_pdf": "data\\wellarchitected-operational-excellence-pillar.pdf",
+    "target_chunk_id": "data\\wellarchitected-operational-excellence-pillar.pdf:36:1",
+    "source_preview": "skill sets are inadequate and defects are not recognized early. Enforce policies that are not speci\ufb01cally delegated to a"
+  },
+  {
+    "question": "According to the desired outcome, what should be used to share application libraries, scripted procedures, and procedure documentation?",
+    "source_pdf": "data\\wellarchitected-operational-excellence-pillar.pdf",
+    "target_chunk_id": "data\\wellarchitected-operational-excellence-pillar.pdf:215:0",
+    "source_preview": "Operational Excellence Pillar AWS Well-Architected Framework OPS11-BP08 Document and share lessons learned Document and "
+  },
+  {
+    "question": "What does the cloud operations and platform enablement (COPE) model seek to establish?",
+    "source_pdf": "data\\wellarchitected-operational-excellence-pillar.pdf",
+    "target_chunk_id": "data\\wellarchitected-operational-excellence-pillar.pdf:31:1",
+    "source_preview": "also gain the bene\ufb01ts of their ongoing development of their service o\ufb00erings. Adding managed services to your operating "
+  },
+  {
+    "question": "What should alerts be tied to in order to reflect business impact accurately?",
+    "source_pdf": "data\\wellarchitected-operational-excellence-pillar.pdf",
+    "target_chunk_id": "data\\wellarchitected-operational-excellence-pillar.pdf:163:0",
+    "source_preview": "Operational Excellence Pillar AWS Well-Architected Framework \u2022 Reduced alert fatigue by focusing on actionable and relev"
+  },
+  {
+    "question": "Which AWS service requires customers to perform all necessary security configuration?",
+    "source_pdf": "data\\wellarchitected-security-pillar.pdf",
+    "target_chunk_id": "data\\wellarchitected-security-pillar.pdf:8:2",
+    "source_preview": "that runs all of the services o\ufb00ered in the AWS Cloud. This infrastructure is composed of the  hardware, software, netwo"
+  },
+  {
+    "question": "How many security areas are defined in the AWS Well-Architected Framework's Security Pillar?",
+    "source_pdf": "data\\wellarchitected-security-pillar.pdf",
+    "target_chunk_id": "data\\wellarchitected-security-pillar.pdf:8:0",
+    "source_preview": "Security Pillar AWS Well-Architected Framework De\ufb01nition Security in the cloud is composed of seven areas: \u2022 Security fo"
+  },
+  {
+    "question": "What does using templates to define standard security controls allow you to track and compare changes over time?",
+    "source_pdf": "data\\wellarchitected-security-pillar.pdf",
+    "target_chunk_id": "data\\wellarchitected-security-pillar.pdf:30:0",
+    "source_preview": "Security Pillar AWS Well-Architected Framework \u2022 Making changes to your standard security controls manually, through a w"
+  },
+  {
+    "question": "Who should not access the emergency access account during normal operations?",
+    "source_pdf": "data\\wellarchitected-security-pillar.pdf",
+    "target_chunk_id": "data\\wellarchitected-security-pillar.pdf:75:3",
+    "source_preview": "the emergency access process. During normal operations, no one should access the emergency  access account and you must "
+  }
+]

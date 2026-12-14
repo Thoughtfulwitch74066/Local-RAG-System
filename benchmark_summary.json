@@ -1,0 +1,11 @@
+{
+  "total_queries": 16,
+  "evaluated_pdfs": 4,
+  "corpus_chunks": 1916,
+  "vector_hit_rate_at_5_pct": 93.8,
+  "hybrid_hit_rate_at_5_pct": 100.0,
+  "avg_vector_retrieval_ms": 97.6,
+  "avg_hybrid_retrieval_ms": 41.2,
+  "avg_generation_latency_s": 11.84,
+  "faithfulness_rate_pct": 93.8
+}

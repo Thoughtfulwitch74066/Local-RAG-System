@@ -1,0 +1,17 @@
+source_pdf,question,target_chunk_id,vector_hit_at_5,hybrid_hit_at_5,vector_retrieval_ms,hybrid_retrieval_ms,generation_latency_s,faithfulness_score
+data\NIST.CSWP.29.pdf,What must be done to backups and other restoration assets before they are used for restoration according to RC.RP-03?,data\NIST.CSWP.29.pdf:27:0,1,1,883.38,39.3,15.27,0
+data\NIST.CSWP.29.pdf,What are the three types of online resources available through the NIST CSF website to help organizations achieve outcomes?,data\NIST.CSWP.29.pdf:5:2,1,1,37.05,41.0,19.29,1
+data\NIST.CSWP.29.pdf,What is the email address for sharing lessons learned about the CSF with NIST?,data\NIST.CSWP.29.pdf:2:0,1,1,39.92,54.14,6.97,1
+data\NIST.CSWP.29.pdf,What is the contact email address for NIST CSWP 29?,data\NIST.CSWP.29.pdf:31:1,1,1,57.36,33.04,5.81,1
+data\owasp-genai-llm-top-10-2026-v1-0.pdf,What method is used to generate a single blocker document without access to the target embedding model or LLM?,data\owasp-genai-llm-top-10-2026-v1-0.pdf:50:3,1,1,25.94,47.56,5.26,1
+data\owasp-genai-llm-top-10-2026-v1-0.pdf,What does Hidden Context Exposure frequently amplify risks in?,data\owasp-genai-llm-top-10-2026-v1-0.pdf:45:3,1,1,56.51,29.78,9.43,1
+data\owasp-genai-llm-top-10-2026-v1-0.pdf,What is the cost per inference on the first turn in the growing context scenario?,data\owasp-genai-llm-top-10-2026-v1-0.pdf:41:0,1,1,118.39,56.24,4.24,1
+data\owasp-genai-llm-top-10-2026-v1-0.pdf,What does MITRE ATLAS catalog under the identifier AML.T0010 for AI supply chain compromise?,data\owasp-genai-llm-top-10-2026-v1-0.pdf:26:1,1,1,32.74,39.24,12.84,1
+data\wellarchitected-operational-excellence-pillar.pdf,What does AWS Control Tower help define for the setup of accounts?,data\wellarchitected-operational-excellence-pillar.pdf:36:1,0,1,55.45,41.43,19.12,1
+data\wellarchitected-operational-excellence-pillar.pdf,"According to the desired outcome, what should be used to share application libraries, scripted procedures, and procedure documentation?",data\wellarchitected-operational-excellence-pillar.pdf:215:0,1,1,38.93,47.73,16.3,1
+data\wellarchitected-operational-excellence-pillar.pdf,What does the cloud operations and platform enablement (COPE) model seek to establish?,data\wellarchitected-operational-excellence-pillar.pdf:31:1,1,1,23.08,40.68,6.4,1
+data\wellarchitected-operational-excellence-pillar.pdf,What should alerts be tied to in order to reflect business impact accurately?,data\wellarchitected-operational-excellence-pillar.pdf:163:0,1,1,36.24,34.08,8.35,1
+data\wellarchitected-security-pillar.pdf,Which AWS service requires customers to perform all necessary security configuration?,data\wellarchitected-security-pillar.pdf:8:2,1,1,62.47,42.88,17.87,1
+data\wellarchitected-security-pillar.pdf,How many security areas are defined in the AWS Well-Architected Framework's Security Pillar?,data\wellarchitected-security-pillar.pdf:8:0,1,1,31.29,39.45,3.76,1
+data\wellarchitected-security-pillar.pdf,What does using templates to define standard security controls allow you to track and compare changes over time?,data\wellarchitected-security-pillar.pdf:30:0,1,1,28.67,38.77,19.2,1
+data\wellarchitected-security-pillar.pdf,Who should not access the emergency access account during normal operations?,data\wellarchitected-security-pillar.pdf:75:3,1,1,34.85,34.45,19.36,1
